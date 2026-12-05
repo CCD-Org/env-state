@@ -1,13 +1,13 @@
 {
   "component": "app-web",
   "environment": "test",
-  "version": "0.2.0-main.4",
-  "sha": "1668682e7f8821462de9168ea2c14881438f4b02",
-  "digest": "sha256:dc24b46b7e458a02feb905865e87708d84b4f97f0693485f948e3af5f6576d98",
+  "version": "0.2.0-main.5",
+  "sha": "64c13acf10cf73294331dec715101f7a64e4aea5",
+  "digest": "sha256:0fd9df455a2ef8abd026d081984fedede1ec888e19accbf5a43f5b1f7a4f211d",
   "release": "",
-  "deployedAt": "2026-12-05T12:23:09+00:00",
-  "deployedBy": "ccd-org-platform-bot[bot]",
-  "run": "https://github.com/CCD-Org/app-web/actions/runs/47519329245",
+  "deployedAt": "2026-12-05T16:41:41+00:00",
+  "deployedBy": "michalpokorski-ship-it",
+  "run": "https://github.com/CCD-Org/app-web/actions/runs/47543462346",
   "migrations": [],
   "flags": {}
 }
