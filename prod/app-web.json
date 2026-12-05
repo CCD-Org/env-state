@@ -1,13 +1,13 @@
 {
   "component": "app-web",
   "environment": "prod",
-  "version": "0.1.0",
-  "sha": "b1649a405ac37d0c63d3b3f7969040d6d037c4b6",
-  "digest": "sha256:358f714d136697e610ca622e48f580bec59305463d029721c83a31692365b0ff",
+  "version": "none",
+  "sha": "",
+  "digest": "",
   "release": "CCD-5",
-  "deployedAt": "2026-12-05T14:56:07+00:00",
-  "deployedBy": "ccd-org-platform-bot[bot]",
-  "run": "https://github.com/CCD-Org/app-web/actions/runs/47533267374",
+  "deployedAt": "2026-12-05T16:28:35+00:00",
+  "deployedBy": "platform (rollback)",
+  "run": "https://github.com/CCD-Org/app-web/actions/runs/47542217574",
   "migrations": [],
   "flags": {}
 }
