@@ -1,13 +1,13 @@
 {
   "component": "app-orders",
   "environment": "test",
-  "version": "0.1.0-main.4",
-  "sha": "bf05d80975d19df559fa98556f6261d1c14d6e0d",
-  "digest": "sha256:9a0e46c7709e4ef7ce01a9e5c8ec09451ff97bcbcce0436ee342d7230070d1fc",
+  "version": "0.1.0-main.5",
+  "sha": "3884fd43ce1caebab9517badeb1846b50a93be51",
+  "digest": "sha256:8d0f581eab480ba3be848a605e6c67fab5950430f0bd1f846382696f006541ea",
   "release": "",
-  "deployedAt": "2026-12-06T16:45:37+00:00",
+  "deployedAt": "2026-12-06T16:54:49+00:00",
   "deployedBy": "Michal-dev-repo",
-  "run": "https://github.com/CCD-Org/app-orders/actions/runs/47674951308",
+  "run": "https://github.com/CCD-Org/app-orders/actions/runs/47675869360",
   "migrations": [],
   "flags": {}
 }
