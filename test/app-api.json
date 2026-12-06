@@ -1,13 +1,13 @@
 {
   "component": "app-api",
   "environment": "test",
-  "version": "0.4.0-main.9",
-  "sha": "7a7c5f84fd1d3ea45409c85c1b484b3351e12cee",
-  "digest": "sha256:67580d079366969813b26a7a68df111efb4f5cf44db95c2dfebe9bc2d2b7b29b",
+  "version": "0.4.0-main.10",
+  "sha": "42266685f5c85262fa5ecbbfab894276dd3804e9",
+  "digest": "sha256:f3c80e69d1a8e63ad8be30bb403bea375456b3c3c0691b1d5667004dd3d033f4",
   "release": "",
-  "deployedAt": "2026-12-06T16:41:56+00:00",
+  "deployedAt": "2026-12-06T16:46:06+00:00",
   "deployedBy": "Michal-dev-repo",
-  "run": "https://github.com/CCD-Org/app-api/actions/runs/47674577406",
+  "run": "https://github.com/CCD-Org/app-api/actions/runs/47674999946",
   "migrations": [],
   "flags": {}
 }
