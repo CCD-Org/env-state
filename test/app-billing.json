@@ -1,0 +1,13 @@
+{
+  "component": "app-billing",
+  "environment": "test",
+  "version": "0.1.0-main.2",
+  "sha": "f066ee9b53af06133f83210097b7f9f252c93e5e",
+  "digest": "sha256:f395e79ff239ad11df79d8d579d15fbb7b656393cd62cc1dc42c6a917b3bdf0c",
+  "release": "",
+  "deployedAt": "2026-12-06T14:46:48+00:00",
+  "deployedBy": "ccd-org-platform-bot[bot]",
+  "run": "https://github.com/CCD-Org/app-billing/actions/runs/47662849205",
+  "migrations": [],
+  "flags": {}
+}
