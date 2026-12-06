@@ -1,13 +1,13 @@
 {
   "component": "app-billing",
   "environment": "test",
-  "version": "0.1.0-main.2",
-  "sha": "f066ee9b53af06133f83210097b7f9f252c93e5e",
-  "digest": "sha256:f395e79ff239ad11df79d8d579d15fbb7b656393cd62cc1dc42c6a917b3bdf0c",
+  "version": "0.1.0-main.3",
+  "sha": "dd4eafcca2579ed1337e92964f692eab625ae344",
+  "digest": "sha256:febb1a25b238d63f222f45c51130effb302a41deed0ef27070d07561d5b0acf1",
   "release": "",
-  "deployedAt": "2026-12-06T14:46:48+00:00",
-  "deployedBy": "ccd-org-platform-bot[bot]",
-  "run": "https://github.com/CCD-Org/app-billing/actions/runs/47662849205",
+  "deployedAt": "2026-12-06T16:41:43+00:00",
+  "deployedBy": "Michal-dev-repo",
+  "run": "https://github.com/CCD-Org/app-billing/actions/runs/47674559891",
   "migrations": [],
   "flags": {}
 }
