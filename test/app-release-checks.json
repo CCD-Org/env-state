@@ -1,0 +1,13 @@
+{
+  "component": "app-release-checks",
+  "environment": "test",
+  "version": "0.1.0-main.2",
+  "sha": "c1332aca3675c2836e2547b37335fb0ad5807281",
+  "digest": "sha256:3adc2a999b96e787f457502ba2bfde2362230384a0ca009dddf1f6afa07bb3d2",
+  "release": "",
+  "deployedAt": "2026-12-07T11:27:38+00:00",
+  "deployedBy": "ccd-org-platform-bot[bot]",
+  "run": "https://github.com/CCD-Org/app-release-checks/actions/runs/47810212478",
+  "migrations": [],
+  "flags": {}
+}
