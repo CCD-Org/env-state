@@ -1,13 +1,13 @@
 {
   "component": "app-test-trends",
   "environment": "test",
-  "version": "0.2.0-main.5",
-  "sha": "e760be7184b62a3cafa8e983c0e9afce4fdbc54e",
-  "digest": "sha256:e5867f9481e94d87a365fb81edeb081bf5c91f24bc60c93e7e738dcd6e053fbd",
+  "version": "0.2.0-main.6",
+  "sha": "29126014228fa3267d54b182c459ae857fd00043",
+  "digest": "sha256:95dfa03f531bc69e03d33b4c73c1e1caa4963ba1c469f8e3537ad608a41355e0",
   "release": "",
-  "deployedAt": "2026-12-29T13:23:09+00:00",
+  "deployedAt": "2026-12-29T15:45:41+00:00",
   "deployedBy": "Michal-dev-repo",
-  "run": "https://github.com/CCD-Org/app-test-trends/actions/runs/52524012128",
+  "run": "https://github.com/CCD-Org/app-test-trends/actions/runs/52555522469",
   "migrations": [],
   "flags": {}
 }
