@@ -1,13 +1,13 @@
 {
   "component": "app-test-trends",
   "environment": "prod",
-  "version": "0.1.1",
-  "sha": "67cb53fc654a9c3c2d3c4d9c15917abb3cdcb8fb",
-  "digest": "sha256:4c135eeb1d81d7ba8a73c26d6602325159e714e4c455798a4f964ccab813d637",
-  "release": "FRG-7",
-  "deployedAt": "2026-12-29T14:36:35+00:00",
+  "version": "0.2.0",
+  "sha": "29126014228fa3267d54b182c459ae857fd00043",
+  "digest": "sha256:121db38e27d311986ae2d3bd8382b74236a784ba86995470f273cd8010e449cb",
+  "release": "FRG-23",
+  "deployedAt": "2026-12-29T17:49:39+00:00",
   "deployedBy": "ccd-org-platform-bot[bot]",
-  "run": "https://github.com/CCD-Org/app-test-trends/actions/runs/52542522452",
+  "run": "https://github.com/CCD-Org/app-test-trends/actions/runs/52578559012",
   "migrations": [],
   "flags": {}
 }
