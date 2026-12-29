@@ -1,0 +1,13 @@
+{
+  "component": "app-work-attributes",
+  "environment": "prod",
+  "version": "0.1.1",
+  "sha": "dba6838bd77f00e183af76e9a3ae1b35d00c6e39",
+  "digest": "sha256:3779c786b7013f94fc8b43c98409ea9840f1d5274e39b92625554d4e2c54f131",
+  "release": "FRG-7",
+  "deployedAt": "2026-12-29T14:39:42+00:00",
+  "deployedBy": "ccd-org-platform-bot[bot]",
+  "run": "https://github.com/CCD-Org/app-work-attributes/actions/runs/52543017034",
+  "migrations": [],
+  "flags": {}
+}
