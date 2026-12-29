@@ -1,13 +1,13 @@
 {
   "component": "app-release-checks",
   "environment": "test",
-  "version": "0.2.0-main.7",
-  "sha": "03992446844442ff1244f4c4d50735534f18b511",
-  "digest": "sha256:611108f264aee3b0c462d997966ee4a3cc2852d020d5833d61b9e2aff170ec72",
+  "version": "0.2.0-main.8",
+  "sha": "0497d5d73b45068f804036288bf9daa6a3464d55",
+  "digest": "sha256:1faaeffb227d38181dc815aee4eeebee8caae2224e0a507c6cca73cb79453c9c",
   "release": "",
-  "deployedAt": "2026-12-29T15:46:00+00:00",
+  "deployedAt": "2026-12-29T17:29:09+00:00",
   "deployedBy": "Michal-dev-repo",
-  "run": "https://github.com/CCD-Org/app-release-checks/actions/runs/52555554036",
+  "run": "https://github.com/CCD-Org/app-release-checks/actions/runs/52574783378",
   "migrations": [],
   "flags": {}
 }
