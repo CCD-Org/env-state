@@ -1,13 +1,13 @@
 {
   "component": "app-sprint-summary",
   "environment": "test",
-  "version": "0.1.0-main.6",
-  "sha": "2cbfce368752c6fabb465673dbeb5d87ba9c7283",
-  "digest": "sha256:392e521d6547aa1a56232fbe225f4411c13e22e4823d1a50643a25a5e346c3d5",
+  "version": "0.2.0-main.7",
+  "sha": "797a563a745fddff0e43633b59dc895849adef88",
+  "digest": "sha256:57866617d0bb6a4f4d44425206bc33ff0dc6c51d46fb46ba1ded2147e04c5334",
   "release": "",
-  "deployedAt": "2026-12-30T09:56:09+00:00",
-  "deployedBy": "Michal-dev-repo",
-  "run": "https://github.com/CCD-Org/app-sprint-summary/actions/runs/52725385200",
+  "deployedAt": "2026-12-30T10:53:05+00:00",
+  "deployedBy": "ccd-org-platform-bot[bot]",
+  "run": "https://github.com/CCD-Org/app-sprint-summary/actions/runs/52734560342",
   "migrations": [],
   "flags": {}
 }
