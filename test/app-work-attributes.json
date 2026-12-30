@@ -1,13 +1,13 @@
 {
   "component": "app-work-attributes",
   "environment": "test",
-  "version": "0.5.0-main.25",
-  "sha": "a08eb97157fc5d6dee7054422e0cdc4b6ec03bee",
-  "digest": "sha256:a81f13e69af82264cbe8be7390cd46f8224829a6e8e21eb0cd70a4bc4331e661",
+  "version": "0.6.0-main.26",
+  "sha": "cc46763ae4e9cfd788c48be9daaabb7ae4a2b759",
+  "digest": "sha256:4638321d74faf9abc49f58b1de5eac1d4d98a7f215a17735f6c30168b49228bf",
   "release": "",
-  "deployedAt": "2026-12-30T15:03:09+00:00",
-  "deployedBy": "Michal-dev-repo",
-  "run": "https://github.com/CCD-Org/app-work-attributes/actions/runs/52775816977",
+  "deployedAt": "2026-12-30T15:09:29+00:00",
+  "deployedBy": "ccd-org-platform-bot[bot]",
+  "run": "https://github.com/CCD-Org/app-work-attributes/actions/runs/52777083916",
   "migrations": [],
   "flags": {}
 }
