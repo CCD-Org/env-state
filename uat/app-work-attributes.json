@@ -1,13 +1,13 @@
 {
   "component": "app-work-attributes",
   "environment": "uat",
-  "version": "0.6.0",
-  "sha": "97b76a24bc52a558cb03ac1ba28193de44549ce3",
-  "digest": "sha256:5f27f40f578d97b6a59c294ce5599c245b4cbeee3ed5d450fbbf08abf5ad8b0f",
-  "release": "FRG-39",
-  "deployedAt": "2026-12-31T08:38:39+00:00",
+  "version": "0.7.0",
+  "sha": "b97a6c1ef3dfe468c53d3899d9180320a7398b1a",
+  "digest": "sha256:4aecc6eda3e99d7e5639bbf2a774fc5bee760b93b2707983c1b036f9b1b46356",
+  "release": "FRG-46",
+  "deployedAt": "2026-12-31T15:37:37+00:00",
   "deployedBy": "ccd-org-platform-bot[bot]",
-  "run": "https://github.com/CCD-Org/app-work-attributes/actions/runs/52932648613",
+  "run": "https://github.com/CCD-Org/app-work-attributes/actions/runs/52991782097",
   "migrations": [],
   "flags": {}
 }
