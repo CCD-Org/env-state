@@ -1,13 +1,13 @@
 {
   "component": "app-sprint-summary",
   "environment": "uat",
-  "version": "0.1.1",
-  "sha": "fead38597da282d28b4341b37a0a9c24dfe873b1",
-  "digest": "sha256:62a423454e1f2a16f99c744be73efa21991d14bfe2f89c51ae3be9d3d72bf3bb",
-  "release": "FRG-31",
-  "deployedAt": "2026-12-30T15:22:04+00:00",
+  "version": "0.2.0",
+  "sha": "88baddae8ae71e54028fa6c52cf5c171f129b245",
+  "digest": "sha256:5f7516be56d36daf7a3d031fd8a2a67fc3f97495d91945a7391f0bd355cf0264",
+  "release": "FRG-39",
+  "deployedAt": "2026-12-31T08:36:28+00:00",
   "deployedBy": "ccd-org-platform-bot[bot]",
-  "run": "https://github.com/CCD-Org/app-sprint-summary/actions/runs/52779369867",
+  "run": "https://github.com/CCD-Org/app-sprint-summary/actions/runs/52932350592",
   "migrations": [],
   "flags": {}
 }
