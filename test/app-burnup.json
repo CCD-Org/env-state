@@ -1,13 +1,13 @@
 {
   "component": "app-burnup",
   "environment": "test",
-  "version": "0.1.0-main.13",
-  "sha": "7baf8352a093fd7c4ec277839103b4a77058f8d7",
-  "digest": "sha256:974b76526a5313d0ae0f10766d474d4852e6bb266aa48d0432fc456fe1d5b86a",
+  "version": "0.1.0-main.14",
+  "sha": "4d16baae2f097e7e69a71dd5d56856007ee30520",
+  "digest": "sha256:51238ac50c76af1f0b537b17af73400775edb117704a9faa3416e698bd1f844e",
   "release": "",
-  "deployedAt": "2027-01-01T12:45:20+00:00",
+  "deployedAt": "2027-01-01T12:47:33+00:00",
   "deployedBy": "Michal-dev-repo",
-  "run": "https://github.com/CCD-Org/app-burnup/actions/runs/53139925731",
+  "run": "https://github.com/CCD-Org/app-burnup/actions/runs/53140162880",
   "migrations": [],
   "flags": {}
 }
